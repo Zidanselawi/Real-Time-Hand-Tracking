@@ -1,0 +1,8 @@
+# Core computer vision dependencies
+opencv-python
+mediapipe
+numpy
+
+# Windows audio control (VolumeHandControl.py)
+comtypes
+pycaw
