@@ -92,9 +92,8 @@ Run one application at a time because each script accesses the webcam.
 - A working webcam is required for the real-time applications.
 - `FingerImages/` and `Header/` are runtime assets and must remain in the project directory.
 - `VolumeHandControl.py` relies on Windows audio APIs and is not a cross-platform volume-control implementation.
-- The current code has some implementation limitations identified during review. In particular, `findPosition()` returns both a landmark list and a bounding box, while `FingerCounter.py` and `HandTrackingModuleGame.py` do not unpack that return value consistently. These scripts may therefore fail as currently written.
-- The camera-read result is not consistently checked before frames are processed. Camera failures or an unavailable frame may cause runtime errors.
-- The code has been documented without modifying its original implementation.
+- The applications use a webcam for real-time hand tracking.
+- `VolumeHandControl.py` is designed for Windows audio control.
 
 ## Project Scope
 
